@@ -72,11 +72,13 @@ NEXT    Migration analysis & validation
 EXPLORE AI/ML integration & intelligent workflows
 ```
 
-## Open-source activity
+## Development activity
 
-<p align="center"><a href="https://github.com/Pranesh-I"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Pranesh-I&amp;bg_color=10151d&amp;color=a7f3d0&amp;line=34d399&amp;point=7dd3fc&amp;area=true&amp;hide_border=true&amp;custom_title=Engineering%20Activity" alt="Recent GitHub contribution activity"/></a></p>
+<p align="center">
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Pranesh-I&theme=tokyonight" alt="GitHub contribution overview"/>
+</p>
 
-[Contribution calendar](https://github.com/Pranesh-I#contribution-graph) · [Public repositories](https://github.com/Pranesh-I?tab=repositories)
+[View live contribution calendar](https://github.com/Pranesh-I#contribution-graph) · [Explore public repositories](https://github.com/Pranesh-I?tab=repositories)
 
 
 ---
