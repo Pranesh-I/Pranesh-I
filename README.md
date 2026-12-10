@@ -36,9 +36,11 @@ engineering_values:
 
 | Project | Engineering focus |
 | :--- | :--- |
-| **[MigrationGuard](https://github.com/Pranesh-I/migrationguard)** | PostgreSQL migration risk analysis, schema dependencies, secure platform architecture and a planned AI intelligence layer. |
 | **[Voice Workflow Assistant](https://github.com/Pranesh-I/voice-workflow-assistant)** | Voice-driven desktop automation, natural-language intent detection and multi-step workflows using Gemini and Tauri. |
-| **[FastAPI Learning](https://github.com/Pranesh-I/FastAPI-Learning)** | Exploring Python API development and backend fundamentals. |
+| **[F4ALL](https://github.com/Pranesh-I/F4ALL)** | AI-powered sports talent assessment platform designed around on-device pose estimation, offline-first mobile workflows and server-side verification. |
+| **[MigrationGuard](https://github.com/Pranesh-I/migrationguard)** | PostgreSQL migration risk analysis, schema dependencies, secure platform architecture and a planned AI intelligence layer. |
+| **[AREE](https://github.com/jeyamoorthi/AREE)** | Collaborative atmospheric risk forecasting and regulatory decision support for Delhi NCR, combining pollution data and meteorological forecasts. |
+| **[PrepX](https://github.com/Pranesh-I/PrepX)** | Explore the project repository. |
 
 ### 04 / Current engineering journey
 
