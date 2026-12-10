@@ -1,5 +1,7 @@
 <img src="./assets/banner.svg" width="100%" alt="Pranesh — Software Development Engineer, Backend Developer, exploring AI and ML"/>
 
+<p align="center"><a href="https://www.linkedin.com/in/pranesh-i-118516371/">LinkedIn</a> &nbsp; | &nbsp; <a href="https://github.com/Pranesh-I?tab=repositories">GitHub repositories</a></p>
+
 ## Building software from the inside out.
 
 I'm **Pranesh**, a software engineering intern and Computer Science engineering student (2024–2028). My primary focus is backend development and software engineering. I'm currently expanding into AI and machine learning to understand how intelligent features can be integrated into reliable software systems.
@@ -11,6 +13,16 @@ developer:
   currently_exploring: [AI, ML, Generative AI, Agentic AI]
   building: MigrationGuard
 ```
+
+## Experience
+
+**Software Engineering Intern — Backend Development**
+
+- Develop REST APIs and backend workflows using Python, FastAPI, PostgreSQL and SQLAlchemy.
+- Implement role-based access control, segregation of duties and data validation.
+- Contribute to automated greenhouse gas calculation workflows, testing and debugging.
+
+**Education:** Computer Science Engineering · Sri Shakthi · 2024–2028
 
 ## Engineering focus
 
@@ -60,16 +72,15 @@ NEXT    Migration analysis & validation
 EXPLORE AI/ML integration & intelligent workflows
 ```
 
-## Activity
+## Open-source activity
 
-<div align="center">
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Pranesh-I&theme=github_dark" alt="GitHub contribution overview"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Pranesh-I&theme=github_dark" alt="GitHub statistics"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Pranesh-I&theme=github_dark" alt="Repository languages"/>
-</div>
+<p align="center"><a href="https://github.com/Pranesh-I"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Pranesh-I&amp;bg_color=10151d&amp;color=a7f3d0&amp;line=34d399&amp;point=7dd3fc&amp;area=true&amp;hide_border=true&amp;custom_title=Engineering%20Activity" alt="Recent GitHub contribution activity"/></a></p>
+
+[Contribution calendar](https://github.com/Pranesh-I#contribution-graph) · [Public repositories](https://github.com/Pranesh-I?tab=repositories)
+
 
 ---
 
 **Build with purpose. Learn with curiosity.**
 
-[Explore my repositories](https://github.com/Pranesh-I?tab=repositories)
+[Connect on LinkedIn](https://www.linkedin.com/in/pranesh-i-118516371/) · [Explore my repositories](https://github.com/Pranesh-I?tab=repositories)
