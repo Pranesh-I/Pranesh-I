@@ -1,1 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250"><defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#24364a" stroke-width="1"/></pattern><linearGradient id="bg"><stop stop-color="#101e31"/><stop offset="1" stop-color="#080e19"/></linearGradient></defs><rect width="900" height="250" rx="16" fill="url(#bg)"/><rect width="900" height="250" rx="16" fill="url(#grid)" opacity=".5"/><g fill="none" stroke="#2dd4bf" stroke-width="2" opacity=".65"><path d="M0 180H95L145 130H220 M900 70H805L755 120H680 M0 45H70L100 75H180 M900 210H810L780 180H720"/><circle cx="220" cy="130" r="4"/><circle cx="680" cy="120" r="4"/></g><circle r="4" fill="#5eead4"><animateMotion dur="5s" repeatCount="indefinite" path="M0 180H95L145 130H220"/></circle><g text-anchor="middle" font-family="monospace"><text x="450" y="55" fill="#5eead4" font-size="15" letter-spacing="4">ENGINEERING INTELLIGENCE</text><text x="450" y="125" fill="#f1f5f9" font-size="60" font-weight="bold" letter-spacing="7">PRANESH</text><text x="450" y="160" fill="#b8c8da" font-size="17">AI / ML · BACKEND · CLOUD</text><text x="450" y="211" fill="#5eead4" font-size="14">Build. Learn. Engineer. Repeat.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Pranesh — building intelligence into real systems">
+<defs>
+<linearGradient id="bg" x1="0" x2="1"><stop stop-color="#09111f"/><stop offset="1" stop-color="#101b31"/></linearGradient>
+<linearGradient id="light" x1="0" x2="1"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#26374f" stroke-width=".8"/></pattern>
+</defs><rect width="1200" height="320" rx="20" fill="url(#bg)"/><rect width="1200" height="320" rx="20" fill="url(#grid)" opacity=".42"/>
+<g opacity=".82" stroke="url(#light)" fill="none" stroke-width="2">
+<path d="M0 230H120L180 170H290"/><path d="M1200 100H1090L1030 160H900"/><path d="M0 75H125L175 125H255"/><path d="M1200 260H1080L1020 220H930"/>
+<circle cx="290" cy="170" r="5" fill="#22d3ee"/><circle cx="900" cy="160" r="5" fill="#a78bfa"/>
+</g>
+<circle r="4" fill="#67e8f9"><animateMotion dur="6s" repeatCount="indefinite" path="M0 230H120L180 170H290"/></circle>
+<circle r="4" fill="#c4b5fd"><animateMotion dur="7s" repeatCount="indefinite" path="M1200 100H1090L1030 160H900"/></circle>
+<g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+<text x="600" y="78" fill="#67e8f9" font-family="monospace" font-size="19" letter-spacing="5">DESIGN. DEVELOP. DEPLOY.</text>
+<text x="600" y="167" fill="#f8fafc" font-size="83" font-weight="800" letter-spacing="9">PRANESH</text>
+<rect x="377" y="187" width="446" height="35" rx="17" fill="#142d42" stroke="#267284"/>
+<text x="600" y="211" fill="#c4eaf4" font-family="monospace" font-size="18">AI / ML  ·  BACKEND  ·  CLOUD</text>
+<text x="600" y="276" fill="#9caec3" font-family="monospace" font-size="17">BUILDING INTELLIGENCE INTO REAL SYSTEMS</text>
+</g></svg>
